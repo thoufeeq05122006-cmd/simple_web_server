@@ -67,8 +67,8 @@ Testing the webserver.
 
 ```
 # OUTPUT:
+![alt text](<Screenshot 2026-11-23 231210.png>)
 
-![alt text](<../Screenshot 2026-11-23 231210.png>)
 
 
 # RESULT:
