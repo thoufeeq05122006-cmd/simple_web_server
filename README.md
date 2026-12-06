@@ -1,6 +1,10 @@
 # EX01 Developing a Simple Webserver
 
+<<<<<<< HEAD
 # Date:04/12/2026
+=======
+# Date:
+>>>>>>> 6621ed46829ec252d8a2ede242289458eb3396aa
 # AIM:
 To develop a simple webserver to serve html pages and display the configuration details of laptop.
 
@@ -21,6 +25,7 @@ Serving the HTML pages.
 Testing the webserver.
 
 # PROGRAM:
+<<<<<<< HEAD
 ```
 
 <!DOCTYPE html>
@@ -71,5 +76,8 @@ Testing the webserver.
 
 
 
+=======
+# OUTPUT:
+>>>>>>> 6621ed46829ec252d8a2ede242289458eb3396aa
 # RESULT:
 The program for implementing simple webserver is executed successfully.
